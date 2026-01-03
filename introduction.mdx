@@ -1,0 +1,105 @@
+---
+title: Introduction to Alexander Kalynychenko's Documentation
+description: Welcome to your default documentation space for organizing and managing project documentation. Discover the overview, key features, and how to get started.
+---
+
+## Overview
+
+Welcome to Alexander Kalynychenko's documentation space. You use this platform to organize, manage, and share all your project documentation efficiently. It provides a centralized hub for creating markdown-based pages, embedding code examples, and structuring content with powerful MDX components. Whether you document codebases, APIs, or project workflows, this space scales with your needs.
+
+## Key Features
+
+Discover the core capabilities that make this documentation space powerful.
+
+<Columns cols={3}>
+  <Card title="Rich MDX Components" icon="components" href="#components">
+    Use components like `<Callout>`, `<Steps>`, and `<Tabs>` to create interactive and engaging docs.
+  </Card>
+  <Card title="Version Control" icon="git-branch" href="#versioning">
+    Track changes with built-in versioning and changelog support using `<Update>` components.
+  </Card>
+  <Card title="Searchable Content" icon="search" href="#search">
+    Full-text search across all pages for quick access to information.
+  </Card>
+</Columns>
+
+<Columns cols={2}>
+  <Card title="Custom Branding" icon="palette" href="#branding">
+    Apply your brand color `#3B82F6` and custom styles seamlessly.
+  </Card>
+  <Card title="Collaboration Tools" icon="users" href="#collaboration">
+    Share pages and invite team members for real-time edits.
+  </Card>
+</Columns>
+
+## Quick Start
+
+Get up and running in minutes with these steps.
+
+<Steps>
+  <Step title="Create Your First Page" icon="file-plus">
+    Navigate to the dashboard and click "New Page". Choose the `introduction.mdx` template.
+  </Step>
+  <Step title="Add Content" icon="edit-3">
+    Write in Markdown or MDX. Insert components like this code example:
+    
+````markdown
+```javascript
+console.log("Hello, Alexander Kalynychenko's docs!");
+```
+````
+  </Step>
+  <Step title="Publish and Share" icon="share-2">
+    Preview changes, then publish. Share the link: `https://docs.example.com/introduction`.
+  </Step>
+</Steps>
+
+## Quick Navigation Guide
+
+Jump to essential sections quickly.
+
+<CodeGroup tabs="Sidebar,Search Bar,Quick Links">
+```markdown
+# Sidebar Navigation
+- Introduction
+- Quickstart
+- Authentication
+```
+```markdown
+# Search Bar
+Type keywords like "MDX components" to find pages instantly.
+```
+```markdown
+# Quick Links
+[Quickstart](/quickstart) | [Changelog](/changelog)
+```
+</CodeGroup>
+
+## Benefits of Using This Space
+
+You benefit from streamlined workflows, reducing documentation overhead by 50%. Maintain consistency with reusable components, ensure accessibility, and integrate seamlessly with tools like GitHub. Teams collaborate without version conflicts, and readers find information faster thanks to structured navigation.
+
+<Callout kind="tip">
+  Customize your space with brand color `#3B82F6` for a professional look. Apply it via CSS variables like `--brand-primary: #3B82F6;`.
+</Callout>
+
+## Brand Guidelines
+
+Follow these guidelines to keep your docs on-brand.
+
+- **Primary Color:** `#3B82F6` (use for buttons, links, and accents)
+- **Typography:** Sans-serif fonts for readability
+- **Icons:** Lucide library (e.g., `book-open`, `code`)
+
+<Expandable title="Advanced Branding" default-open="false">
+  Override themes by editing `theme.config.tsx`:
+  
+````tsx
+export default {
+  color: '#3B82F6',
+  logo: '/logo.svg'
+};
+````
+</Expandable>
+
+Ready to dive deeper? Check the [Quickstart](/quickstart) next.

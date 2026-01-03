@@ -1,0 +1,154 @@
+---
+title: Core Features
+description: Explore the essential tools for managing and structuring your project documentation effectively.
+---
+
+## Overview
+
+Alexander Kalynychenko provides a comprehensive suite of tools to streamline your documentation workflows. You can create, organize, search, version, and share documents efficiently within your project space. These core features empower you to maintain structured, up-to-date documentation without complexity.
+
+<Callout kind="info">
+  Start with the essentials: create pages, organize into folders, and enable search to keep your docs accessible.
+</Callout>
+
+## Key Features
+
+Discover the main capabilities at a glance.
+
+<Columns cols={3}>
+  <Card title="Page Workflows" icon="edit-3" href="#page-creation">
+    Create and edit pages with intuitive tools.
+  </Card>
+  <Card title="Organization" icon="folder" href="#organization">
+    Structure projects and folders logically.
+  </Card>
+  <Card title="Search & Filter" icon="search" href="#search">
+    Find content quickly across your space.
+  </Card>
+  <Card title="Version Control" icon="git-branch" href="#version-control">
+    Track changes with full history.
+  </Card>
+  <Card title="Export & Share" icon="share-2" href="#export">
+    Distribute docs in multiple formats.
+  </Card>
+</Columns>
+
+## Page Creation and Editing Workflows
+
+Follow these steps to build and refine your documentation pages.
+
+<Steps>
+  <Step title="Create a New Page" icon="plus">
+    Navigate to your project root and select "New Page". Choose from templates like guide, reference, or blank MDX.
+  </Step>
+  <Step title="Edit Content" icon="edit-3">
+    Use the visual editor for markdown and components. Preview changes in real-time.
+    
+````markdown
+## My Feature Page
+
+This is your new documentation page.
+
+<Callout kind="tip">Add components here.</Callout>
+````
+  </Step>
+  <Step title="Publish" icon="check-circle">
+    Save and publish. Pages auto-index for search.
+  </Step>
+</Steps>
+
+## Folder and Project Organization
+
+Organize your docs using folders for hierarchy or projects for collaboration.
+
+<Tabs>
+  <Tab title="Folders" icon="folder">
+    Create nested folders to group related pages.
+    
+    ```
+    docs/
+    ├── features/
+    │   ├── page1.mdx
+    │   └── page2.mdx
+    └── guides/
+        └── quickstart.mdx
+    ```
+    
+    Drag and drop to reorder.
+  </Tab>
+  <Tab title="Projects" icon="package">
+    Group pages into projects for team access control.
+    
+    <CodeGroup tabs="CLI,UI">
+````bash
+alexander project create my-docs --team dev-team
+````
+````jsx
+// UI: Dashboard > New Project > Name: "my-docs"
+````
+    </CodeGroup>
+  </Tab>
+</Tabs>
+
+## Search and Filtering Capabilities
+
+Search across all pages with full-text indexing. Filter by tags, folders, or dates.
+
+| Feature | Description | Example Query |
+|---------|-------------|---------------|
+| Full-Text Search | Matches titles and content | `authentication flow` |
+| Tag Filtering | Narrow by labels | `tag:feature` |
+| Date Range | Recent changes | `modified:>2024-01-01` |
+| Folder Scope | Limit to paths | `path:features/` |
+
+<Callout kind="tip">
+  Use quotes for exact phrases: `"core features"`.
+</Callout>
+
+## Version Control for Documents
+
+Track every change with built-in versioning, similar to Git.
+
+<ExpandableGroup>
+  <Expandable title="View History" default-open="true">
+    Right-click a page and select "History". Revert or compare diffs.
+  </Expandable>
+  <Expandable title="Branching">
+    Create branches for drafts: `main` for live, `dev` for previews.
+  </Expandable>
+</ExpandableGroup>
+
+<CodeGroup tabs="CLI,API">
+````bash
+alexander docs revert my-page.mdx --version v1.2
+````
+````javascript
+await alexander.docs.revert({
+  path: 'my-page.mdx',
+  version: 'v1.2'
+});
+````
+</CodeGroup>
+
+## Export and Sharing Options
+
+Share your docs easily.
+
+- **Export Formats**: PDF, HTML, Markdown ZIP
+- **Public Links**: Generate shareable URLs
+- **Embeds**: iFrame code for sites
+
+```bash
+alexander export project --format pdf --output docs.pdf
+```
+
+<Columns cols={2}>
+  <Card title="Public Sharing" icon="globe" horizontal>
+    Enable public access for read-only views.
+  </Card>
+  <Card title="Team Invites" icon="users" horizontal>
+    Invite collaborators with role-based permissions.
+  </Card>
+</Columns>
+
+Ready to build? Check the [quickstart](/quickstart) for hands-on setup.

@@ -1,0 +1,111 @@
+---
+title: Changelog
+description: Track the latest updates, improvements, and changes to Alexander Kalynychenko's Documentation space.
+---
+
+## Recent Releases
+
+Stay informed about all changes to Alexander Kalynychenko's Documentation space. You receive notifications for new releases through your subscribed channels. Each release includes new features, improvements, bug fixes, and occasional breaking changes.
+
+<Callout kind="info">
+  Check the tags on each update: `feature` for new capabilities, `bugfix` for resolved issues, `improvement` for enhancements, and `breaking` for changes requiring action.
+</Callout>
+
+<Update label="2024-10-15" description="v1.2.0" tags={["feature", "bugfix"]}>
+
+## New Features
+
+- Added support for custom brand colors, including `#3B82F6` as the default blue theme.
+- Introduced Mermaid diagram rendering directly in code blocks for flowcharts and sequences.
+- Enabled YAML frontmatter validation to prevent parsing errors in documentation pages.
+
+## Bug Fixes
+
+- Fixed special character escaping for `{`, `}`, `<`, and `>` in prose text.
+- Resolved nested code block rendering issues using 4-backtick fences inside JSX components.
+- Corrected heading hierarchy enforcement, ensuring no H1 usage in page bodies.
+
+</Update>
+
+<Update label="2024-09-20" description="v1.1.0" tags={["feature", "improvement"]}>
+
+## New Features
+
+- Integrated 15+ JSX components like `<Steps>`, `<Tabs>`, and `<CodeGroup>` for richer documentation.
+- Added `<ParamField>` and `<ResponseField>` for API parameter documentation.
+- Launched `<Update>` component specifically for changelog entries.
+
+## Improvements
+
+- Enhanced component syntax validation with double-quoted string attributes and proper JSX expressions.
+- Optimized page load times by predefining Lucide icons like `book-open`, `zap`, and `shield`.
+- Improved accessibility with required `alt` and `title` attributes on images and embeds.
+
+</Update>
+
+<Update label="2024-08-10" description="v1.0.0" tags={["feature", "breaking"]}>
+
+## New Features
+
+- Core MDX documentation engine with frontmatter support and H2-first heading rules.
+- Built-in support for standard Markdown tables, lists, and escaped inline code.
+- Initial component library including `<Callout>`, `<Card>`, and `<Columns>`.
+
+## Breaking Changes
+
+- Removed support for H1 headings; all pages now require YAML frontmatter titles.
+- Standardized on PascalCase component names and self-closing rules.
+- Enforced no `<Mermaid>` JSX component; use fenced `mermaid` code blocks only.
+
+</Update>
+
+## Upcoming Roadmap
+
+Discover what's next for Alexander Kalynychenko's Documentation space. These features prioritize user feedback and documentation best practices.
+
+<Columns cols={3}>
+  <Card title="Advanced Search" icon="search" href="#">
+    Full-text search across all pages with syntax highlighting for code results.
+  </Card>
+  <Card title="Versioned Docs" icon="git-branch" href="#">
+    Maintain multiple documentation versions with easy switching.
+  </Card>
+  <Card title="AI Assistance" icon="bot" href="#">
+    Generate MDX pages automatically from natural language prompts.
+  </Card>
+</Columns>
+
+## How to Migrate Between Versions
+
+Follow these steps to update your documentation space smoothly, especially after breaking changes.
+
+<Steps>
+  <Step title="Review Breaking Changes" icon="alert-triangle">
+
+    Scan the latest `<Update>` entries for `breaking` tags.
+
+    <CodeGroup tabs="bash,CLI">
+    ````bash
+    npm audit docs-site
+    ````
+    ````bash
+    docs-site migrate --from v1.0.0 --to v1.2.0
+    ````
+    </CodeGroup>
+
+  </Step>
+  <Step title="Update Components" icon="settings">
+    Replace deprecated syntax with new JSX patterns.
+  </Step>
+  <Step title="Test Parsing" icon="check-circle">
+    Validate all `.mdx` files parse without errors.
+  </Step>
+</Steps>
+
+<Expandable title="Contribution Guidelines" default-open="false">
+  Submit pull requests via GitHub. Focus on adding new components or fixing parsing issues. Run `npm run lint-mdx` before committing.
+</Expandable>
+
+## Stay Updated
+
+Subscribe to release notifications to never miss an update. You can also [view the GitHub repository](https://github.com/example/alexander-docs) for full commit history.

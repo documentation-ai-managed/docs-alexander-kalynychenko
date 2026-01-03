@@ -1,0 +1,157 @@
+---
+title: Customizing Your Documentation Space
+description: Personalize your documentation environment to match your branding and workflow preferences.
+---
+
+## Overview
+
+Customize Alexander Kalynychenko's documentation space to align with your brand and team needs. Apply your brand color (`#3B82F6`), manage user access, tailor navigation, connect external services, and fine-tune layouts. These options help you create a professional, efficient workspace.
+
+<Columns cols={3}>
+  <Card title="Brand Colors" icon="palette" href="#applying-brand-colors">
+    Match your visual identity.
+  </Card>
+  <Card title="User Permissions" icon="users" href="#configuring-user-permissions">
+    Control team access levels.
+  </Card>
+  <Card title="Custom Navigation" icon="menu" href="#setting-up-custom-navigation">
+    Build intuitive menus.
+  </Card>
+  <Card title="External Integrations" icon="plug" href="#integrating-external-tools">
+    Connect your tools.
+  </Card>
+  <Card title="Advanced Layouts" icon="layout" href="#advanced-layout-options">
+    Optimize page structures.
+  </Card>
+</Columns>
+
+## Applying Brand Colors and Themes
+
+Set your primary brand color to `#3B82F6` for buttons, links, and accents. Update the theme in your space settings.
+
+<Steps>
+  <Step title="Access Settings" icon="settings">
+    Navigate to **Space Settings** > **Appearance**.
+  </Step>
+  <Step title="Enter Brand Color" icon="palette">
+    Input your hex code: `#3B82F6`.
+  </Step>
+  <Step title="Preview and Save" icon="save">
+    Preview changes and click **Apply**.
+  </Step>
+</Steps>
+
+<CodeGroup tabs="JSON,YAML">
+  ```json
+  {
+    "theme": {
+      "primaryColor": "#3B82F6",
+      "logoUrl": "https://your-logo.example.com/logo.png"
+    }
+  }
+  ```
+  ```yaml
+  theme:
+    primaryColor: "#3B82F6"
+    logoUrl: "https://your-logo.example.com/logo.png"
+  ```
+</CodeGroup>
+
+<Callout kind="tip">
+  Test your color on multiple devices to ensure readability.
+</Callout>
+
+## Configuring User Permissions
+
+Define who can view, edit, or administer your documentation. Use role-based access for security.
+
+| Role          | View | Edit | Admin |
+|---------------|------|------|-------|
+| Guest         | ✅   | ❌   | ❌    |
+| Editor        | ✅   | ✅   | ❌    |
+| Administrator | ✅   | ✅   | ✅    |
+
+<ParamField path="permissions.role" param-type="string" required="true">
+  Assign roles like `editor` or `admin`.
+</ParamField>
+
+<ParamField body="users" param-type="array" required="false">
+  List user emails: `["user@example.com"]`.
+</ParamField>
+
+## Setting Up Custom Navigation Menus
+
+Create tailored sidebars and top menus for better navigation.
+
+<Tabs>
+  <Tab title="Sidebar Menu" icon="sidebar">
+    Configure persistent left navigation.
+    
+    ```javascript
+    const sidebarItems = [
+      { title: "Home", href: "/" },
+      { title: "API", href: "/api" },
+      { title: "Guides", href: "/guides" }
+    ];
+    ```
+  </Tab>
+  <Tab title="Top Menu" icon="navigation">
+    Add dropdowns for quick access.
+    
+    ```javascript
+    const topMenu = [
+      { title: "Docs", href: "/docs" },
+      { title: "Support", href: "/support" }
+    ];
+    ```
+  </Tab>
+</Tabs>
+
+## Integrating with External Tools
+
+Connect your documentation to tools like GitHub, Slack, or webhooks.
+
+<CodeGroup tabs="Webhook,GitHub">
+  ```javascript
+  // Webhook integration
+  fetch("https://your-webhook-url.com/webhook", {
+    method: "POST",
+    headers: { "Authorization": "Bearer YOUR_TOKEN" },
+    body: JSON.stringify({ event: "doc-updated" })
+  });
+  ```
+  ```yaml
+  # GitHub Actions sync
+  integrations:
+    github:
+      repo: "your-org/docs"
+      token: "YOUR_GITHUB_TOKEN"
+  ```
+</CodeGroup>
+
+## Advanced Layout Options
+
+<Expandable title="Custom CSS Overrides" default-open="false">
+  Inject custom styles for unique layouts.
+  
+  ```css
+  .doc-content {
+    max-width: 1200px;
+    background: linear-gradient(to right, #3B82F6, white);
+  }
+  ```
+</Expandable>
+
+<Expandable title="Responsive Breakpoints">
+  Set custom media queries.
+  
+  | Breakpoint | Width     |
+  |------------|-----------|
+  | Mobile     | `<768px`  |
+  | Tablet     | `768-1024px` |
+  | Desktop    | `>1024px` |
+</Expandable>
+
+<Callout kind="alert">
+  Backup your config before advanced changes. Test in a staging space first.
+</Callout>

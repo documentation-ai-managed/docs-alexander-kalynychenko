@@ -1,0 +1,165 @@
+---
+title: Getting Started
+description: Set up your account and create your first documentation page in minutes to begin organizing your projects.
+---
+
+## Prerequisites
+
+Before you begin, ensure you have:
+
+- A modern web browser like Chrome, Firefox, or Safari
+- An email address for account verification
+- Optional: Existing Markdown files or content to import
+
+<Callout kind="info">
+
+You complete setup in under 5 minutes. No credit card required for the free tier.
+
+</Callout>
+
+## Create Your Account
+
+Follow these steps to sign up and access your documentation space.
+
+<Steps>
+  <Step title="Visit the Dashboard" icon="monitor">
+    Open your browser and navigate to `https://dashboard.example.com`.
+  </Step>
+  <Step title="Sign Up" icon="user-plus">
+    Click **Sign Up** and enter your email, name, and a secure password. Verify your email via the confirmation link sent to your inbox.
+  </Step>
+  <Step title="Log In" icon="log-in">
+    Return to `https://dashboard.example.com/login` and sign in with your credentials. You land on the main dashboard.
+  </Step>
+</Steps>
+
+## Dashboard Navigation
+
+The dashboard provides quick access to your projects and tools. Use these key sections to manage your documentation.
+
+<Columns cols={3}>
+  <Card title="Projects" icon="folder" href="#projects">
+    View, create, and organize your documentation spaces.
+  </Card>
+  <Card title="Pages" icon="file-text" href="#pages">
+    Edit, preview, and publish individual pages.
+  </Card>
+  <Card title="Templates" icon="layout" href="#templates">
+    Start with pre-built templates for quick setup.
+  </Card>
+</Columns>
+
+## Create Your First Page
+
+Build your initial documentation page using either the visual editor or Markdown.
+
+<Tabs>
+  <Tab title="Visual Editor" icon="edit-3">
+    1. Click **New Page** on the dashboard.
+    2. Select a template or start blank.
+    3. Add headings, text, and components using the toolbar.
+    4. Preview and click **Publish**.
+
+    <Callout kind="tip">
+
+    Drag-and-drop images directly into the editor.
+
+    </Callout>
+  </Tab>
+  <Tab title="Markdown" icon="code">
+    Choose **Markdown Mode** when creating the page.
+
+````markdown
+# Welcome Page
+
+## Introduction
+
+This is your first documentation page.
+
+- List item 1
+- List item 2
+````
+
+    Save and preview to see rendered output.
+  </Tab>
+</Tabs>
+
+## Import Existing Content
+
+Bring in your current docs seamlessly.
+
+<CodeGroup tabs="Markdown,HTML">
+  ```markdown
+  # Existing Doc
+
+  ## Section
+
+  Content from your repo.
+  ```
+  ```html
+  <!DOCTYPE html>
+  <html>
+  <head><title>Doc</title></head>
+  <body>
+    <h1>Existing Doc</h1>
+    <p>Content from HTML.</p>
+  </body>
+  </html>
+  ```
+</CodeGroup>
+
+<Steps>
+  <Step title="Upload Files" icon="upload">
+    Drag files to the **Import** section or use the upload button.
+  </Step>
+  <Step title="Review and Edit" icon="edit">
+    Scan for errors, then publish imported pages.
+  </Step>
+</Steps>
+
+## Basic Organization Tips
+
+Organize projects for easy management.
+
+- Use folders for related docs (e.g., `/api`, `/guides`)
+- Add frontmatter to pages for metadata:
+
+````yaml
+---
+title: My Page
+description: Page summary
+---
+````
+
+- Link pages with `[Internal Link](/path/to/page)`
+
+<Expandable title="Advanced Folder Structure" default-open="false">
+
+```
+docs/
+├── introduction.mdx
+├── quickstart.mdx
+├── api/
+│   └── endpoints.mdx
+└── guides/
+    └── best-practices.mdx
+```
+
+</Expandable>
+
+## Next Steps
+
+<Columns cols={2}>
+  <Card title="Explore Templates" icon="layout" href="/introduction">
+    Customize with pre-built layouts.
+  </Card>
+  <Card title="Advanced Editing" icon="settings" href="/authentication">
+    Learn authentication for teams.
+  </Card>
+</Columns>
+
+<Callout kind="success">
+
+Congratulations! You created your first page. Check the [changelog](/changelog) for updates.
+
+</Callout>
